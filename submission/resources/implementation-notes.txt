@@ -31,3 +31,14 @@ FEATURE 4: LOCALSTORAGE THEME TOGGLE
 - If light-mode is now active, saves 'light' to localStorage using localStorage.setItem('theme', 'light') and updates button text to 'Dark Mode'
 - If light-mode is off, saves 'dark' to localStorage and updates button text to 'Light Mode'
 - Result: theme choice persists across page refreshes because it is saved in localStorage
+
+FEATURE 5: BANNER CLICK REVEAL
+- Added an id="bannerImg" to the existing banner image in index.html
+- Added a <div class="banner-caption"> inside the hero-banner div containing a short caption about the artist
+- In styles.css, set .hero-banner to position: relative and cursor: pointer to make it feel clickable
+- Styled .banner-caption with position: absolute and display: none so it is hidden by default, overlaying the bottom of the banner
+- Added a .visible class to styles.css that sets display: block to show the caption
+- In script.js, grabbed the banner image and caption using getElementById()
+- Added a click event listener to the banner image
+- When clicked, uses classList.toggle('visible') to add or remove the visible class on the caption
+- Result: clicking the banner shows the caption overlay, clicking again hides it

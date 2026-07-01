@@ -88,3 +88,10 @@ themeToggle.addEventListener('click', function() {
         themeToggle.textContent = 'Light Mode';
     }
 });
+// ===== FEATURE 5: BANNER CLICK REVEAL =====
+const bannerImg = document.getElementById('bannerImg');
+const bannerCaption = document.getElementById('bannerCaption');
+
+bannerImg.addEventListener('click', function() {
+    bannerCaption.classList.toggle('visible');
+});

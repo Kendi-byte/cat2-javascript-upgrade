@@ -399,3 +399,23 @@ body.light-mode nav ul li a {
 body.light-mode .hero-banner {
     background-color: #131212;
 }
+/* BANNER CAPTION */
+.hero-banner {
+    position: relative;
+    cursor: pointer;
+}
+.banner-caption {
+    display: none;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff8f2;
+    padding: 12px;
+    font-size: 1.2em;
+    letter-spacing: 2px;
+}
+.banner-caption.visible {
+    display: block;
+}
