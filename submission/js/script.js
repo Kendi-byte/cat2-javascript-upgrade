@@ -22,3 +22,27 @@ artworks.forEach(function(artwork) {
 
     galleryGrid.appendChild(card);
 });
+// FEATURE 2: ADD & REMOVE WISHLIST 
+const wishlistBtn = document.getElementById('wishlistBtn');
+const wishlistInput = document.getElementById('wishlistInput');
+const wishlistItems = document.getElementById('wishlistItems');
+
+wishlistBtn.addEventListener('click', function() {
+    const itemText = wishlistInput.value.trim();
+
+    if (itemText === '') return;
+
+    const li = document.createElement('li');
+    li.textContent = itemText;
+
+    const removeBtn = document.createElement('button');
+    removeBtn.textContent = 'Remove';
+    removeBtn.addEventListener('click', function() {
+        li.remove();
+    });
+
+    li.appendChild(removeBtn);
+    wishlistItems.appendChild(li);
+
+    wishlistInput.value = '';
+});
