@@ -1,0 +1,9 @@
+FEATURE 1: LOOP-RENDERED PORTFOLIO
+- Removed hardcoded <article> cards from the .gallery-grid div in index.html
+- Created a JavaScript array called 'artworks' containing 6 objects
+- Each object has 3 properties: name, image (file path), and medium (description)
+- Used forEach() to loop through the array
+- For each artwork, created an <article> element using createElement()
+- Used template literals to set the innerHTML with the artwork's name, image and medium
+- Used appendChild() to add each card into the #galleryGrid div
+- Result: the 6 portfolio cards are now rendered dynamically by JS instead of being hardcoded in HTML
