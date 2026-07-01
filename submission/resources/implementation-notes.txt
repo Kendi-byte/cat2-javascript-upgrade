@@ -20,3 +20,14 @@ FEATURE 2: DYNAMIC ADD & REMOVE WISHLIST
 - Used appendChild() to add the Remove button into the li, then the li into the wishlist ul
 - Clears the input field after each item is added
 
+FEATURE 4: LOCALSTORAGE THEME TOGGLE
+- Added a theme toggle button in index.html inside the header
+- In styles.css, added a .light-mode class that overrides background colors, section colors, text colors and nav styles to create a light theme
+- In script.js, grabbed the toggle button using getElementById()
+- On page load, checks localStorage using localStorage.getItem('theme') to see if the user had previously saved a theme preference
+- If saved theme is 'light', adds the light-mode class to the body and updates the button text accordingly
+- Added a click event listener to the toggle button
+- When clicked, uses classList.toggle() to switch the light-mode class on and off on the body element
+- If light-mode is now active, saves 'light' to localStorage using localStorage.setItem('theme', 'light') and updates button text to 'Dark Mode'
+- If light-mode is off, saves 'dark' to localStorage and updates button text to 'Light Mode'
+- Result: theme choice persists across page refreshes because it is saved in localStorage

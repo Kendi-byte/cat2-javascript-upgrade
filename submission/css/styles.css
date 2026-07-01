@@ -105,7 +105,7 @@ section{
 section:hover{
     border-left-color: var(--col-cyan);
 }
-h3{
+h3,label{
     color: var(--col-coral);
 }
 p, h4 {
@@ -373,3 +373,29 @@ img {
     }
 }
 
+/* LIGHT MODE */
+body.light-mode {
+    background-color: #0c0c0c;
+}
+body.light-mode header {
+    background-color: #121111;
+}
+body.light-mode section {
+    background-color: #ffffff;
+    border-left-color: #b50a0c;
+}
+body.light-mode p,
+body.light-mode h4,
+body.light-mode main ul,
+body.light-mode main li {
+    color: #08131f;
+}
+body.light-mode h2 {
+    color: #b50a0c;
+}
+body.light-mode nav ul li a {
+    background-color: #f0e8e0;
+}
+body.light-mode .hero-banner {
+    background-color: #131212;
+}

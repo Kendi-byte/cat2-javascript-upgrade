@@ -66,3 +66,25 @@ contactForm.addEventListener('submit', function(event) {
         formFeedback.style.color = '#fff8f2';
     }
 });
+
+//  FEATURE 4: LOCALSTORAGE THEME TOGGLE 
+const themeToggle = document.getElementById('themeToggle');
+
+// check if user had a saved theme from before
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme === 'light') {
+    document.body.classList.add('light-mode');
+    themeToggle.textContent = 'Dark Mode';
+}
+
+themeToggle.addEventListener('click', function() {
+    document.body.classList.toggle('light-mode');
+
+    if (document.body.classList.contains('light-mode')) {
+        localStorage.setItem('theme', 'light');
+        themeToggle.textContent = 'Dark Mode';
+    } else {
+        localStorage.setItem('theme', 'dark');
+        themeToggle.textContent = 'Light Mode';
+    }
+});
