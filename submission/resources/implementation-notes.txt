@@ -7,3 +7,16 @@ FEATURE 1: LOOP-RENDERED PORTFOLIO
 - Used template literals to set the innerHTML with the artwork's name, image and medium
 - Used appendChild() to add each card into the #galleryGrid div
 - Result: the 6 portfolio cards are now rendered dynamically by JS instead of being hardcoded in HTML
+
+FEATURE 2: DYNAMIC ADD & REMOVE WISHLIST
+- Added a new <section id="wishlist"> in index.html with a text input, a Save button, and an empty <ul> to hold items
+- In script.js, grabbed the input, button and list elements using getElementById()
+- Added a click event listener to the Save button
+- When clicked, reads the input value using .value.trim() to remove extra spaces
+- If input is empty, the function returns early (nothing happens)
+- Used createElement('li') to create a new list item with the input text
+- Used createElement('button') to create a Remove button for each item
+- The Remove button has its own click event listener that calls li.remove() to delete that specific item
+- Used appendChild() to add the Remove button into the li, then the li into the wishlist ul
+- Clears the input field after each item is added
+

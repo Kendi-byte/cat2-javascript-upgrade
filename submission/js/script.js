@@ -46,3 +46,23 @@ wishlistBtn.addEventListener('click', function() {
 
     wishlistInput.value = '';
 });
+
+// FEATURE 3: FORM HANDLING WITH VALIDATION
+const contactForm = document.getElementById('contactForm');
+const formFeedback = document.getElementById('formFeedback');
+
+contactForm.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('userName').value.trim();
+    const email = document.getElementById('userEmail').value.trim();
+    const message = document.getElementById('userMessage').value.trim();
+
+    if (name === '' || email === '' || message === '') {
+        formFeedback.textContent = 'Please fill in all fields before submitting.';
+        formFeedback.style.color = '#f10909';
+    } else {
+        formFeedback.textContent = ' Thank you ' + name + '! We will be in touch soon.';
+        formFeedback.style.color = '#fff8f2';
+    }
+});
